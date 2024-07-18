@@ -15,3 +15,8 @@ Steganography is the technique of hiding data within an ordinary, nonsecret file
 
 ![Untitled](https://github.com/user-attachments/assets/7d1dfa59-a482-4139-b925-43f91cca9f32)
 
+open the output image with notepad as shown below
+
+![image](https://github.com/user-attachments/assets/e15b5dff-ae48-459a-aeb0-08ef184da7bf)
+
+
