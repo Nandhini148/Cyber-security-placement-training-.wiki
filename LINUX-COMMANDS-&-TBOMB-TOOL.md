@@ -16,7 +16,7 @@ eg : Create a text file and give any content for about 25 lines. Now enter : hea
 ![image](https://github.com/user-attachments/assets/a8ffc3ba-773d-4287-aa43-4abca34e7867)
 
 
-![image](https://github.com/user-attachments/assets/380e2b8f-36fa-490e-aad9-9ad290248dde)
+
 
 
 
@@ -41,12 +41,39 @@ eg : Create a text file and give any content for about 25 lines. Now enter : hea
 ## SEARCH OPERATIONS
 
 
-1.  find command : find /etc - type f-name apache2
+1.  find command :
+###  find /etc - type f-name apache2
          find command started at the top of the file system(/), went through every directory looking for apache2 in the file name, and then listed all the instances found.
 
 2.  ps aux | grep apache
 
 
 ![image](https://github.com/user-attachments/assets/029a5b9a-6bf1-4691-97e7-9ca49c0b1b43)
+
+
+
+## TBOMB TOOL
+
+    TBomb is a free and open-source tool available on GitHub which is used to perform call and SMS bombing on the target phone number. This is the best tool for performing pranks on someone. This tool is written in python, so you must have python installed in your kali linux operating system.
+
+### STEPS
+
+     1. Search TBomb tool in github and download the tool using gitclone.
+     2. After installation 
+     ## python --version
+     ## sudo apt install git
+     ## gitclone https://github.com/TheSpeedX/TBomb.git
+     ## cd tbomb
+     ## bash TBomb.sh
+
+     3. Select attack type enter the victim mobile number also select the number of times 
+
+![image](https://github.com/user-attachments/assets/203972d3-0dfd-42db-993e-87de477373d1)
+
+
+![image](https://github.com/user-attachments/assets/cd1c822a-8442-46d3-a3bd-7096054ca95f)
+
+
+
 
 
