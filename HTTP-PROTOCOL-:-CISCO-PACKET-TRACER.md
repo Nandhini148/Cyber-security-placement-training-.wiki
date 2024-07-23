@@ -2,7 +2,7 @@
 
 ## CISCO PACKET TRACER 
 
-### Packet Tracer is a cross-platform visual simulation tool designed by Cisco Systems that allows users to create network topologies and imitate modern computer networks. The software allows users to simulate the configuration of Cisco routers and switches using a simulated command line interface.
+Packet Tracer is a cross-platform visual simulation tool designed by Cisco Systems that allows users to create network topologies and imitate modern computer networks. The software allows users to simulate the configuration of Cisco routers and switches using a simulated command line interface.
 
 
 # SIMULATING A HTTP PROTOCOL USING CISCO PACKET TRACER
@@ -35,7 +35,7 @@
 ![CPT 8](https://github.com/user-attachments/assets/007c8076-8db2-4926-8e87-087562b0426b)
 
 
-Select index.html --> edit --> build the html code and save the page.
+Under HTTP select index.html --> edit --> build the html code and save the page.
 
 
 ![image](https://github.com/user-attachments/assets/38f3cfdd-896c-42aa-96f0-b70fee0b0d32)
